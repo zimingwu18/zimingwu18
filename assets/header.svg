@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 225" width="100%" role="img" aria-label="Leaving the Internet a little better than I found it.">
   <style>
     .title {
-      font-family: "Segoe UI Light", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-size: 21.5px;
-      font-weight: 300;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 23px;
+      font-weight: 400;
       font-style: italic;
-      letter-spacing: 0.025em;
+      letter-spacing: 0.015em;
       fill: #24292f;
     }
     .subtitle {
