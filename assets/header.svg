@@ -10,10 +10,10 @@
     }
     .subtitle {
       font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
-      font-size: 12px;
+      font-size: 14px;
       font-weight: 400;
-      letter-spacing: 0.04em;
-      fill: #656d76;
+      letter-spacing: 0.02em;
+      fill: #59636e;
     }
     .step-line {
       fill: none;
@@ -44,7 +44,7 @@
   <text x="450" y="66" text-anchor="middle" class="title">
     Leaving the Internet a little better than I found it.
   </text>
-  <text x="450" y="104" text-anchor="middle" class="subtitle">
+  <text x="450" y="106" text-anchor="middle" class="subtitle">
     For strangers, for tomorrow, for the joy of creating.
   </text>
 
