@@ -1,0 +1,43 @@
+name: Update Open Source contributions
+
+on:
+  schedule:
+    - cron: '23 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/update-oss.yml'
+      - 'scripts/update_oss.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-oss
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test updater
+        run: python scripts/update_oss.py --self-test
+      - name: Refresh public upstream PRs
+        run: python scripts/update_oss.py
+      - name: Commit changes if needed
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore: refresh upstream open-source contributions"
+          git push origin HEAD:main
