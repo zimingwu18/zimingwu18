@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="160" viewBox="0 0 800 160" role="img" aria-labelledby="title desc">
+  <title id="title">Leaving the Internet a little better than I found it.</title>
+  <desc id="desc">For strangers, for tomorrow, for the joy of creating.</desc>
+  <g fill="#e6edf3" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="400">
+    <text x="400" y="28" font-size="20" font-style="italic">Leaving the Internet a little better than I found it.</text>
+    <text x="400" y="65" font-size="16">For strangers, for tomorrow, for the joy of creating.</text>
+  </g>
+  <path d="M14 132 H137 V122 H241 V132 H354 V112 H450 V122 H554 V101 H662 V122 H786" fill="none" stroke="#90969d" stroke-width="5" stroke-dasharray="10 8" stroke-linecap="butt" stroke-linejoin="miter"/>
+  <path d="M436 88 H451 V94 H458 V105 H451 V111 H436 V105 H429 V94 H436 Z" fill="#90969d"/>
+</svg>

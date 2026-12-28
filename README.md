@@ -1,19 +1,14 @@
 <div align="center">
-
-*Leaving the Internet a little better than I found it.*
-
-For strangers, for tomorrow, for the joy of creating.
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/intro-light.svg">
+    <img src="assets/intro-light.svg" width="100%" alt="Leaving the Internet a little better than I found it. For strangers, for tomorrow, for the joy of creating.">
+  </picture>
 </div>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/pixel-trail-dark.svg">
-  <img src="assets/pixel-trail.svg" width="100%" height="56" alt="">
-</picture>
 
 ---
 
-## Open Source
+## Open Source Contributions
 
 <!-- OSS:START -->
 
