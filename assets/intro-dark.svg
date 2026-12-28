@@ -1,10 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="160" viewBox="0 0 800 160" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="160" viewBox="0 0 800 160" role="img" aria-labelledby="title description">
   <title id="title">Leaving the Internet a little better than I found it.</title>
-  <desc id="desc">For strangers, for tomorrow, for the joy of creating.</desc>
-  <g fill="#e6edf3" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="400">
-    <text x="400" y="28" font-size="20" font-style="italic">Leaving the Internet a little better than I found it.</text>
-    <text x="400" y="65" font-size="16">For strangers, for tomorrow, for the joy of creating.</text>
+  <desc id="description">For strangers, for tomorrow, for the joy of creating. A little pixel traveler on a path toward the horizon.</desc>
+  <g text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">
+    <text x="400" y="33" font-size="23" font-style="italic" font-weight="400" fill="#e6edf3">Leaving the Internet a little better than I found it.</text>
   </g>
-  <path d="M14 132 H137 V122 H241 V132 H354 V112 H450 V122 H554 V101 H662 V122 H786" fill="none" stroke="#90969d" stroke-width="5" stroke-dasharray="10 8" stroke-linecap="butt" stroke-linejoin="miter"/>
-  <path d="M436 88 H451 V94 H458 V105 H451 V111 H436 V105 H429 V94 H436 Z" fill="#90969d"/>
+  <text x="400" y="59" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" fill="#9da7b3">For strangers, for tomorrow, for the joy of creating.</text>
+  <g shape-rendering="crispEdges">
+    <path d="M24 143 H128 V132 H228 V139 H332 V120 H442 V129 H548 V110 H660 V120 H776" fill="none" stroke="#59636e" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="butt"/>
+    <!-- A small traveler, with a backpack, facing the road ahead. Feet meet the path at y=120. -->
+    <g transform="translate(382 87)" fill="#c1c9d2">
+      <path d="M9 0 H21 V3 H24 V12 H12 V9 H9 Z"/>
+      <rect x="21" y="6" width="3" height="3" fill="#9da7b3"/>
+      <path d="M9 12 H21 V24 H9 Z M6 15 H9 V21 H6 Z M21 15 H27 V18 H21 Z"/>
+      <path d="M3 12 H9 V24 H3 V21 H0 V15 H3 Z" fill="#59636e"/>
+      <path d="M9 24 H15 V30 H12 V33 H3 V30 H9 Z M18 24 H24 V30 H30 V33 H21 V30 H18 Z"/>
+    </g>
+    <!-- A waypoint rather than a finish line; the road continues beyond it. -->
+    <g transform="translate(613 86)">
+      <rect width="3" height="24" fill="#8b959f"/>
+      <path d="M3 0 H21 V3 H18 V6 H21 V9 H3 Z" fill="#8b959f"/>
+    </g>
+  </g>
 </svg>
