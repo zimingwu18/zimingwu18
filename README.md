@@ -1,9 +1,5 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/intro-minimal-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/intro-minimal-light.svg">
-    <img src="assets/intro-minimal-light.svg" width="100%" alt="Leaving the Internet a little better than I found it. For strangers, for tomorrow, for the joy of creating.">
-  </picture>
+  <img src="./assets/header.svg" alt="Leaving the Internet a little better than I found it." width="100%" />
 </div>
 
 ---
