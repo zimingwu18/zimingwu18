@@ -182,7 +182,7 @@ def row(pr, icon_owners=None):
     repo, number, summary, url, _ = pr
     prefix = icon_tag(repo, 20, icon_owners)
     return (f"| {prefix}**[{repo}](https://github.com/{repo})**<br>"
-            f"[![Stars](https://img.shields.io/github/stars/{repo}?style=flat-square&label=&color=555555&logo=github)]"
+            f"[![Stars](https://img.shields.io/github/stars/{repo}?style=social)]"
             f"(https://github.com/{repo}/stargazers) | {summary} | [#{number}]({url}) |")
 
 
@@ -254,6 +254,7 @@ def self_test():
     assert "&lt;script&gt; &#124; &#91;x&#93;" in block
     assert './assets/org-icons/other-org.svg" width="20" height="20"' in block
     assert './assets/org-icons/other-org.svg" width="16" height="16"' in block
+    assert "img.shields.io/github/stars/Other-Org/repo?style=social" in block
     assert "wip-org.svg" not in block
     block_no_wip = render(prs, [], icon_owners={"other-org"})
     assert "Work in Progress" not in block_no_wip
