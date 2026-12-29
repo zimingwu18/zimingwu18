@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 225" width="100%" role="img" aria-label="Leaving the Internet a little better than I found it.">
+  <style>
+    .title {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 23px;
+      font-weight: 400;
+      font-style: italic;
+      letter-spacing: 0.015em;
+      fill: #e6edf3;
+    }
+    .subtitle {
+      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+      font-size: 14px;
+      font-weight: 400;
+      letter-spacing: 0.02em;
+      fill: #8b949e;
+    }
+    .step-line {
+      fill: none;
+      stroke: #484f58;
+      stroke-width: 1.25;
+      stroke-dasharray: 5 5;
+      stroke-linecap: round;
+    }
+    .node-dot { fill: #6e7681; }
+    .px-dark { fill: #8b949e; }
+    .px-green { fill: #2ea043; }
+    .px-light { fill: #56d364; }
+    .px-sparkle { fill: #58a6ff; }
+  </style>
+
+  <text x="450" y="66" text-anchor="middle" class="title">
+    Leaving the Internet a little better than I found it.
+  </text>
+  <text x="450" y="106" text-anchor="middle" class="subtitle">
+    For strangers, for tomorrow, for the joy of creating.
+  </text>
+
+  <g transform="translate(0, 12)">
+    <path class="step-line" d="
+      M 24 184 L 152 184
+      Q 156 184 156 180 L 156 174 Q 156 170 160 170 L 276 170
+      Q 280 170 280 174 L 280 180 Q 280 184 284 184 L 396 184
+      Q 400 184 400 180 L 400 164 Q 400 160 404 160 L 506 160
+      Q 510 160 510 164 L 510 168 Q 510 172 514 172 L 621 172
+      Q 625 172 625 168 L 625 152 Q 625 148 629 148 L 741 148
+      Q 745 148 745 152 L 745 168 Q 745 172 749 172 L 876 172
+    " />
+
+    <g transform="translate(173, 167)" class="node-dot">
+      <rect x="2" y="0" width="2" height="6" />
+      <rect x="0" y="2" width="6" height="2" />
+    </g>
+
+    <g transform="translate(742, 157)" class="node-dot">
+      <rect x="2" y="0" width="2" height="6" />
+      <rect x="0" y="2" width="6" height="2" />
+    </g>
+
+    <g transform="translate(486, 141)">
+      <g class="px-dark">
+        <rect x="2" y="0" width="6" height="2" />
+        <rect x="0" y="2" width="2" height="4" />
+        <rect x="8" y="2" width="2" height="6" />
+        <rect x="2" y="6" width="2" height="2" />
+        <rect x="4" y="8" width="8" height="2" />
+        <rect x="10" y="8" width="2" height="8" />
+        <rect x="14" y="4" width="6" height="2" />
+        <rect x="12" y="6" width="2" height="6" />
+        <rect x="20" y="6" width="2" height="4" />
+        <rect x="18" y="10" width="2" height="2" />
+        <rect x="12" y="12" width="6" height="2" />
+        <rect x="8" y="16" width="6" height="2" />
+        <rect x="6" y="18" width="10" height="2" />
+      </g>
+      <g class="px-green">
+        <rect x="4" y="2" width="4" height="2" />
+        <rect x="2" y="4" width="6" height="2" />
+        <rect x="4" y="6" width="4" height="2" />
+        <rect x="14" y="6" width="4" height="2" />
+        <rect x="14" y="8" width="6" height="2" />
+        <rect x="14" y="10" width="4" height="2" />
+      </g>
+      <g class="px-light">
+        <rect x="2" y="2" width="2" height="2" />
+        <rect x="18" y="6" width="2" height="2" />
+      </g>
+    </g>
+
+    <g transform="translate(511, 134)" class="px-sparkle">
+      <rect x="2" y="0" width="2" height="2" />
+      <rect x="0" y="2" width="2" height="2" />
+      <rect x="4" y="2" width="2" height="2" />
+      <rect x="2" y="4" width="2" height="2" />
+    </g>
+  </g>
+</svg>

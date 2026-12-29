@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="140" viewBox="0 0 800 140" role="img" aria-labelledby="title description">
-  <title id="title">Leaving the Internet a little better than I found it.</title>
-  <desc id="description">For strangers, for tomorrow, for the joy of creating.</desc>
-  <g text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="400">
-    <text x="400" y="28" font-size="20" font-style="italic" fill="#e6edf3">Leaving the Internet a little better than I found it.</text>
-    <text x="400" y="58" font-size="15" fill="#9da7b3">For strangers, for tomorrow, for the joy of creating.</text>
-  </g>
-  <path d="M20 116 H126 V105 H232 V116 H338 V94 H444 V105 H550 V83 H656 V105 H780" fill="none" stroke="#6e7681" stroke-width="4" stroke-dasharray="10 8" shape-rendering="crispEdges" stroke-linecap="butt" stroke-linejoin="miter"/>
-</svg>

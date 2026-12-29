@@ -1,5 +1,11 @@
 <div align="center">
-  <img src="./assets/header.svg" alt="Leaving the Internet a little better than I found it." width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+    <img src="./assets/header-light.svg" alt="Leaving the Internet a little better than I found it." width="100%" />
+  </picture>
+  <p>
+    <sub>M.S. in Computer Science · Beijing Normal University · LLM/VLM, Agent Systems &amp; AI Infra · <a href="mailto:zimingwu651@gmail.com">zimingwu651@gmail.com</a></sub>
+  </p>
 </div>
 
 ---
@@ -35,13 +41,13 @@ Contributed **3 merged PRs across 3 upstream open-source projects.**
 | Project | Contribution | PR |
 | :--- | :--- | :--- |
 | **[vllm-project/vllm](https://github.com/vllm-project/vllm)**<br>[![Stars](https://img.shields.io/github/stars/vllm-project/vllm?style=flat-square&label=&color=555555&logo=github)](https://github.com/vllm-project/vllm/stargazers) | Preserve RoPE cache precision across queries and device transfers. | [#78494](https://github.com/vllm-project/vllm/pull/78494) |
+| **[huggingface/transformers](https://github.com/huggingface/transformers)**<br>[![Stars](https://img.shields.io/github/stars/huggingface/transformers?style=flat-square&label=&color=555555&logo=github)](https://github.com/huggingface/transformers/stargazers) | Cast Gemma4AudioModel output attention_mask to bool. | [#52477](https://github.com/huggingface/transformers/pull/52477) |
+| **[ray-project/ray](https://github.com/ray-project/ray)**<br>[![Stars](https://img.shields.io/github/stars/ray-project/ray?style=flat-square&label=&color=555555&logo=github)](https://github.com/ray-project/ray/stargazers) | Fix duplicate final checkpoint on XGBoost resume in RayReportCallback. | [#69500](https://github.com/ray-project/ray/pull/69500) |
 | **[BerriAI/litellm](https://github.com/BerriAI/litellm)**<br>[![Stars](https://img.shields.io/github/stars/BerriAI/litellm?style=flat-square&label=&color=555555&logo=github)](https://github.com/BerriAI/litellm/stargazers) | Release MCPServer copies retained by open requests and subscription listeners. | [#61962](https://github.com/BerriAI/litellm/pull/61962) |
 | **[pypa/pipenv](https://github.com/pypa/pipenv)**<br>[![Stars](https://img.shields.io/github/stars/pypa/pipenv?style=flat-square&label=&color=555555&logo=github)](https://github.com/pypa/pipenv/stargazers) | Record PEP 740 attestation identities in pylock.toml. | [#7096](https://github.com/pypa/pipenv/pull/7096) |
 | **[pypa/pipenv](https://github.com/pypa/pipenv)**<br>[![Stars](https://img.shields.io/github/stars/pypa/pipenv?style=flat-square&label=&color=555555&logo=github)](https://github.com/pypa/pipenv/stargazers) | Support locking and installing project optional dependencies in pylock.toml. | [#7092](https://github.com/pypa/pipenv/pull/7092) |
 | **[lightgbm-org/LightGBM](https://github.com/lightgbm-org/LightGBM)**<br>[![Stars](https://img.shields.io/github/stars/lightgbm-org/LightGBM?style=flat-square&label=&color=555555&logo=github)](https://github.com/lightgbm-org/LightGBM/stargazers) | Fix CUDA exclusive prefix-sum out-of-bounds reads and block reduction. | [#7629](https://github.com/lightgbm-org/LightGBM/pull/7629) |
-| **[kirodotdev/KiroCrew](https://github.com/kirodotdev/KiroCrew)**<br>[![Stars](https://img.shields.io/github/stars/kirodotdev/KiroCrew?style=flat-square&label=&color=555555&logo=github)](https://github.com/kirodotdev/KiroCrew/stargazers) | fix(memory): require quoted rules and reject placeholder situations in contradiction verdicts | [#61922](https://github.com/kirodotdev/KiroCrew/pull/61922) |
-| **[ray-project/ray](https://github.com/ray-project/ray)**<br>[![Stars](https://img.shields.io/github/stars/ray-project/ray?style=flat-square&label=&color=555555&logo=github)](https://github.com/ray-project/ray/stargazers) | &#91;Train&#93; Fix duplicate final checkpoint on XGBoost resume in RayReportCallback | [#69500](https://github.com/ray-project/ray/pull/69500) |
-| **[huggingface/transformers](https://github.com/huggingface/transformers)**<br>[![Stars](https://img.shields.io/github/stars/huggingface/transformers?style=flat-square&label=&color=555555&logo=github)](https://github.com/huggingface/transformers/stargazers) | Fix Gemma4AudioModel returning non-bool attention&#95;mask | [#52477](https://github.com/huggingface/transformers/pull/52477) |
+| **[kirodotdev/KiroCrew](https://github.com/kirodotdev/KiroCrew)**<br>[![Stars](https://img.shields.io/github/stars/kirodotdev/KiroCrew?style=flat-square&label=&color=555555&logo=github)](https://github.com/kirodotdev/KiroCrew/stargazers) | Require quoted rules and reject placeholder situations in memory contradiction verdicts. | [#61922](https://github.com/kirodotdev/KiroCrew/pull/61922) |
 
 </details>
 

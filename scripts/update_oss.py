@@ -24,12 +24,24 @@ SUMMARIES = {
     "kirodotdev/KiroCrew#61029": "Fixed system proxy bypass handling on Windows and macOS without blocking the async event loop; added regression tests.",
     "EvolvingLMMs-Lab/lmms-eval#2069": "Removed broken MMMU-Pro composite task definitions, unused helpers and stale references.",
     "vllm-project/vllm#78494": "Preserve RoPE cache precision across queries and device transfers.",
+    "huggingface/transformers#52477": "Cast Gemma4AudioModel output attention_mask to bool.",
+    "ray-project/ray#69500": "Fix duplicate final checkpoint on XGBoost resume in RayReportCallback.",
     "BerriAI/litellm#61962": "Release MCPServer copies retained by open requests and subscription listeners.",
     "lightgbm-org/LightGBM#7629": "Fix CUDA exclusive prefix-sum out-of-bounds reads and block reduction.",
     "pypa/pipenv#7096": "Record PEP 740 attestation identities in pylock.toml.",
-    "pypa/pipenv#7092": "Support locking and installing project optional dependencies in pylock.toml."
+    "pypa/pipenv#7092": "Support locking and installing project optional dependencies in pylock.toml.",
+    "kirodotdev/KiroCrew#61922": "Require quoted rules and reject placeholder situations in memory contradiction verdicts.",
 }
-PRIORITY = ["vllm-project/vllm","BerriAI/litellm","pypa/pipenv","lightgbm-org/LightGBM","kirodotdev/KiroCrew","EvolvingLMMs-Lab/lmms-eval"]
+PRIORITY = [
+    "vllm-project/vllm",
+    "huggingface/transformers",
+    "ray-project/ray",
+    "BerriAI/litellm",
+    "pypa/pipenv",
+    "lightgbm-org/LightGBM",
+    "kirodotdev/KiroCrew",
+    "EvolvingLMMs-Lab/lmms-eval",
+]
 
 
 def get_prs(status):
