@@ -37,7 +37,7 @@ Contributed **4 merged PRs across 3 upstream open-source projects.**
 </details>
 
 <details>
-<summary>Work in Progress (7 open upstream PRs)</summary>
+<summary>Work in Progress (8 open upstream PRs)</summary>
 
 | Project | Contribution | PR |
 | :--- | :--- | :--- |
@@ -48,6 +48,7 @@ Contributed **4 merged PRs across 3 upstream open-source projects.**
 | **[pypa/pipenv](https://github.com/pypa/pipenv)**<br>[![Stars](https://img.shields.io/github/stars/pypa/pipenv?style=social)](https://github.com/pypa/pipenv/stargazers) | Support locking and installing project optional dependencies in pylock.toml. | [#7092](https://github.com/pypa/pipenv/pull/7092) |
 | **[lightgbm-org/LightGBM](https://github.com/lightgbm-org/LightGBM)**<br>[![Stars](https://img.shields.io/github/stars/lightgbm-org/LightGBM?style=social)](https://github.com/lightgbm-org/LightGBM/stargazers) | Fix CUDA exclusive prefix-sum out-of-bounds reads and block reduction. | [#7629](https://github.com/lightgbm-org/LightGBM/pull/7629) |
 | **[kirodotdev/KiroCrew](https://github.com/kirodotdev/KiroCrew)**<br>[![Stars](https://img.shields.io/github/stars/kirodotdev/KiroCrew?style=social)](https://github.com/kirodotdev/KiroCrew/stargazers) | Require quoted rules and reject placeholder situations in memory contradiction verdicts. | [#61922](https://github.com/kirodotdev/KiroCrew/pull/61922) |
+| **[infiniflow/ragflow](https://github.com/infiniflow/ragflow)**<br>[![Stars](https://img.shields.io/github/stars/infiniflow/ragflow?style=social)](https://github.com/infiniflow/ragflow/stargazers) | feat(ocr): add OvisOCR2 whole-page PDF and image OCR integration | [#24400](https://github.com/infiniflow/ragflow/pull/24400) |
 
 </details>
 
