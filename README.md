@@ -55,7 +55,9 @@ Contributed **3 merged PRs across 3 upstream open-source projects.**
 
 ---
 
-## Featured Projects
+## Personal Projects
+
+Personal research and engineering projects.
 
 | Project | Description | Focus |
 | :--- | :--- | :--- |
