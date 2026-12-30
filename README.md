@@ -14,21 +14,25 @@
 
 <!-- OSS:START -->
 
-Contributed **4 merged PRs across 3 upstream open-source projects.**
+Contributed **6 merged PRs across 4 upstream open-source projects.**
 
 | Project | Contribution | PR |
 | :--- | :--- | :--- |
 | <img src="./assets/org-icons/pypa.svg" width="20" height="20" alt="" align="absmiddle" />&nbsp;**[pypa/pipenv](https://github.com/pypa/pipenv)**<br>[![Stars](https://img.shields.io/github/stars/pypa/pipenv?style=social)](https://github.com/pypa/pipenv/stargazers) | Record PEP 740 attestation identities in pylock.toml. | [#7096](https://github.com/pypa/pipenv/pull/7096) |
+| <img src="./assets/org-icons/lightgbm-org.svg" width="20" height="20" alt="" align="absmiddle" />&nbsp;**[lightgbm-org/LightGBM](https://github.com/lightgbm-org/LightGBM)**<br>[![Stars](https://img.shields.io/github/stars/lightgbm-org/LightGBM?style=social)](https://github.com/lightgbm-org/LightGBM/stargazers) | Fix CUDA exclusive prefix-sum out-of-bounds reads and block reduction. | [#7629](https://github.com/lightgbm-org/LightGBM/pull/7629) |
 | <img src="./assets/org-icons/kirodotdev.svg" width="20" height="20" alt="" align="absmiddle" />&nbsp;**[kirodotdev/KiroCrew](https://github.com/kirodotdev/KiroCrew)**<br>[![Stars](https://img.shields.io/github/stars/kirodotdev/KiroCrew?style=social)](https://github.com/kirodotdev/KiroCrew/stargazers) | Fixed system proxy bypass handling on Windows and macOS without blocking the async event loop; added regression tests. | [#61029](https://github.com/kirodotdev/KiroCrew/pull/61029) |
 | <img src="./assets/org-icons/evolvinglmms-lab.svg" width="20" height="20" alt="" align="absmiddle" />&nbsp;**[EvolvingLMMs-Lab/lmms-eval](https://github.com/EvolvingLMMs-Lab/lmms-eval)**<br>[![Stars](https://img.shields.io/github/stars/EvolvingLMMs-Lab/lmms-eval?style=social)](https://github.com/EvolvingLMMs-Lab/lmms-eval/stargazers) | Removed broken MMMU-Pro composite task definitions, unused helpers and stale references. | [#2069](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/2069) |
 
 <details>
-<summary>All merged contributions (4 PRs · 3 projects)</summary>
+<summary>All merged contributions (6 PRs · 4 projects)</summary>
 
 
 - <img src="./assets/org-icons/pypa.svg" width="16" height="16" alt="" align="absmiddle" />&nbsp;**[pypa/pipenv](https://github.com/pypa/pipenv)**
   - [#7096](https://github.com/pypa/pipenv/pull/7096) — Record PEP 740 attestation identities in pylock.toml.
   - [#7094](https://github.com/pypa/pipenv/pull/7094) — Fixed unrequested extras leaking into default Pylock dependency selection; added regression tests.
+  - [#7092](https://github.com/pypa/pipenv/pull/7092) — Support locking and installing project optional dependencies in pylock.toml.
+- <img src="./assets/org-icons/lightgbm-org.svg" width="16" height="16" alt="" align="absmiddle" />&nbsp;**[lightgbm-org/LightGBM](https://github.com/lightgbm-org/LightGBM)**
+  - [#7629](https://github.com/lightgbm-org/LightGBM/pull/7629) — Fix CUDA exclusive prefix-sum out-of-bounds reads and block reduction.
 - <img src="./assets/org-icons/kirodotdev.svg" width="16" height="16" alt="" align="absmiddle" />&nbsp;**[kirodotdev/KiroCrew](https://github.com/kirodotdev/KiroCrew)**
   - [#61029](https://github.com/kirodotdev/KiroCrew/pull/61029) — Fixed system proxy bypass handling on Windows and macOS without blocking the async event loop; added regression tests.
 - <img src="./assets/org-icons/evolvinglmms-lab.svg" width="16" height="16" alt="" align="absmiddle" />&nbsp;**[EvolvingLMMs-Lab/lmms-eval](https://github.com/EvolvingLMMs-Lab/lmms-eval)**
@@ -37,7 +41,7 @@ Contributed **4 merged PRs across 3 upstream open-source projects.**
 </details>
 
 <details>
-<summary>Work in Progress (8 open upstream PRs)</summary>
+<summary>Work in Progress (6 open upstream PRs)</summary>
 
 | Project | Contribution | PR |
 | :--- | :--- | :--- |
@@ -45,8 +49,6 @@ Contributed **4 merged PRs across 3 upstream open-source projects.**
 | **[huggingface/transformers](https://github.com/huggingface/transformers)**<br>[![Stars](https://img.shields.io/github/stars/huggingface/transformers?style=social)](https://github.com/huggingface/transformers/stargazers) | Cast Gemma4AudioModel output attention_mask to bool. | [#52477](https://github.com/huggingface/transformers/pull/52477) |
 | **[ray-project/ray](https://github.com/ray-project/ray)**<br>[![Stars](https://img.shields.io/github/stars/ray-project/ray?style=social)](https://github.com/ray-project/ray/stargazers) | Fix duplicate final checkpoint on XGBoost resume in RayReportCallback. | [#69500](https://github.com/ray-project/ray/pull/69500) |
 | **[BerriAI/litellm](https://github.com/BerriAI/litellm)**<br>[![Stars](https://img.shields.io/github/stars/BerriAI/litellm?style=social)](https://github.com/BerriAI/litellm/stargazers) | Release MCPServer copies retained by open requests and subscription listeners. | [#61962](https://github.com/BerriAI/litellm/pull/61962) |
-| **[pypa/pipenv](https://github.com/pypa/pipenv)**<br>[![Stars](https://img.shields.io/github/stars/pypa/pipenv?style=social)](https://github.com/pypa/pipenv/stargazers) | Support locking and installing project optional dependencies in pylock.toml. | [#7092](https://github.com/pypa/pipenv/pull/7092) |
-| **[lightgbm-org/LightGBM](https://github.com/lightgbm-org/LightGBM)**<br>[![Stars](https://img.shields.io/github/stars/lightgbm-org/LightGBM?style=social)](https://github.com/lightgbm-org/LightGBM/stargazers) | Fix CUDA exclusive prefix-sum out-of-bounds reads and block reduction. | [#7629](https://github.com/lightgbm-org/LightGBM/pull/7629) |
 | **[kirodotdev/KiroCrew](https://github.com/kirodotdev/KiroCrew)**<br>[![Stars](https://img.shields.io/github/stars/kirodotdev/KiroCrew?style=social)](https://github.com/kirodotdev/KiroCrew/stargazers) | Require quoted rules and reject placeholder situations in memory contradiction verdicts. | [#61922](https://github.com/kirodotdev/KiroCrew/pull/61922) |
 | **[infiniflow/ragflow](https://github.com/infiniflow/ragflow)**<br>[![Stars](https://img.shields.io/github/stars/infiniflow/ragflow?style=social)](https://github.com/infiniflow/ragflow/stargazers) | feat(ocr): add OvisOCR2 whole-page PDF and image OCR integration | [#24400](https://github.com/infiniflow/ragflow/pull/24400) |
 
